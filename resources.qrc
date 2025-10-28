@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/assets">
+        <file>fonts/pt-root-ui_regular.ttf</file>
+        <file>fonts/pt-root-ui_vf.ttf</file>
+    </qresource>
+</RCC>
